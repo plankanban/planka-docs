@@ -67,6 +67,12 @@ Once the services are running, browse to **BASE_URL** and log in as **YOUR_ADMIN
 
 Running it behind a [reverse proxy](../../configuration/reverse-proxy/nginx.md)? Set `TRUST_PROXY=true` as well. All settings are listed under [Environment Variables](../../configuration/environment-variables.md).
 
+## Weeny Cloud
+
+This community option runs the PLANKA Community image and PostgreSQL on your own Weeny Cloud server. The deployment guide covers initial account setup and the locations of the database and attachments.
+
+[![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/planka)
+
 ## Additional Info
 
 If you're not using Docker volumes and prefer to directly link folders (bind mounts), you'll need to adjust the permissions of those folders. This ensures that the default user running the Node.js application (usually called "node" with a user ID of 1000) can make changes to the files and folders inside. Run the following command to adjust the permissions:
